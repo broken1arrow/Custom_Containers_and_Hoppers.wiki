@@ -1,1 +1,1 @@
-Welcome to the Chest_storage wiki!
+Welcome to the Cheststorage wiki!
