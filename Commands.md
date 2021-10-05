@@ -22,4 +22,4 @@ The <upgradename> is the upgrade name you has inside the container settings. All
 
 ![](https://i.imgur.com/CNjy0bh.png)
 
-/chest import save command is when you has import all data you want and now you want to save it (it is loaded to a temporary cache and will be cleaned after import). Yes or no is if you want to load it to cache or it will load next server restart or when player open the imported container (depending on your settings).
+chest import save command is when you has import all data you want and now you want to save it (it is loaded to a temporary cache and will be cleaned after import). Yes or no is if you want to load it to cache or it will load next server restart or when player open the imported container (depending on your settings).
