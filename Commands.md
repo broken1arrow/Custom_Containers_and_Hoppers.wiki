@@ -6,7 +6,7 @@ CommandName | Permission | Explanation
 /chest import `<pluginName> <container type you want to import> <filename> <upgradename>` | cheststorage.admin.command.import | Import data from other plugin.
 /chest import save <yes,no> | cheststorage.admin.command.import | after import save it to database and/or to cache too.
 /chest reload | cheststorage.admin.command.reload | reload the yaml settings.
-/chest give `<pluginName> <filename> <upgradename>` | cheststorage.admin.command.transfer | transfer data to or from SQLite to MySql or opposite.
+/chest give `<filename> <upgradename>` | cheststorage.admin.command.transfer | transfer data to or from SQLite to MySql or opposite.
 /chest transfer `<SQlittle,MySql>`| cheststorage.admin.command.import | Import data from other plugin.
 /chest menu | cheststorage.command.menu | open the main menu used for players.
 
@@ -22,4 +22,23 @@ The <upgradename> is the upgrade name you has inside the container settings. All
 
 ![](https://i.imgur.com/CNjy0bh.png)
 
-chest import save command is when you has import all data you want and now you want to save it (it is loaded to a temporary cache and will be cleaned after import). Yes or no is if you want to load it to cache or it will load next server restart or when player open the imported container (depending on your settings).
+### chest import save 
+is when you has import all data you want and now you want to save it (it is loaded to a temporary cache and will be cleaned after import). Yes or no is if you want to load it to cache or it will load next server restart or when player open the imported container (depending on your settings).
+
+## Reload command
+Reload all yaml files, including chest and hopper settings folder.
+
+## Give command
+Will give you a container after how you has set it up inside the yaml file. 
+
+The <filename> in Chest and hopper settings in chestStorage you want to take settings from.
+
+The <upgradename> is only some types some has this option (other container´s has only one upgrade). Can look like this on the image, recommend you only change this before you start to use that yaml file (The containers use that file will stop work if you change it after you already placed containers with the old update name). 
+
+![](https://i.imgur.com/6rxxrhJ.png)
+
+## Transfer command 
+will move the data to or from MySQL (depending what you chose). Depending on your settings, it will ether only save to database or/and to cache (depending on settings in databaseSettings.yml).
+
+## Menu command 
+Is the main menu for players, here can players change settings (if chest shall have effects,sound and soo on), has a party where players can invite other players, to open filter menu for link and suction containers, change which blocks container are linked too and upgrade the hopper. For the crafting chest he can change recipe for crafting-chest (will not change ho some can open the "normal chest inventory"). 
