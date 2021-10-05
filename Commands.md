@@ -1,5 +1,5 @@
 
-CommandName | Permission | Explanation
+Command Name | Permission | Explanation
 ------------ | ------------- | -------------
 /chest import `<pluginName> <container type you want to import> <filename> <upgradename>` | cheststorage.admin.command.import | Import data from other plugin.
 /chest import save <yes,no> | cheststorage.admin.command.import | after import save it to database and/or to cache too.
