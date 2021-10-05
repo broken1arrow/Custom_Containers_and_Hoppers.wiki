@@ -1,5 +1,3 @@
-# Commands
-
 
 CommandName | Permission | Explanation
 ------------ | ------------- | -------------
