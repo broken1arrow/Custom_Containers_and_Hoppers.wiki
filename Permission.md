@@ -25,39 +25,39 @@ You has to set it to false in your permission plugin to deny one or several perm
   `cheststorage.settingsmenu.*`
 *  children
 ```
-      cheststorage.settings.suction_border: true
-      cheststorage.settings.hologram: true
-      cheststorage.settings.effects_container: true
-      cheststorage.settings.timer_setting: true
-      cheststorage.settings.effects_container_place: true
-      cheststorage.settings.show_effects_crafitems: true
-      cheststorage.settings.show_effects_selltems: true
-      cheststorage.settings.sound_effects_craftems: true
-      cheststorage.settings.sound_effects_selltems: true
-      cheststorage.settings.sound_effects_container_pickupitems: true
-      cheststorage.settings.sound_effects_openclose: true
-      cheststorage.settings.display_player_nameonholo: true
-      cheststorage.settings.sound.effects_container_place: true
+      cheststorage.settings.suction_border
+      cheststorage.settings.hologram
+      cheststorage.settings.effects_container
+      cheststorage.settings.timer_setting
+      cheststorage.settings.effects_container_place
+      cheststorage.settings.show_effects_crafitems
+      cheststorage.settings.show_effects_selltems
+      cheststorage.settings.sound_effects_craftems
+      cheststorage.settings.sound_effects_selltems
+      cheststorage.settings.sound_effects_container_pickupitems
+      cheststorage.settings.sound_effects_openclose
+      cheststorage.settings.display_player_nameonholo
+      cheststorage.settings.sound.effects_container_place
   
 ```
 ### When right click on link and suction container, open link/suction menu.
   `cheststorage.link.suction.menu.*`
 * children
 ```
-      cheststorage.link.suction.menu.linkcontainer: true
-      cheststorage.link.suction.menu.upgrade: true
-      cheststorage.link.suction.menu.whiteblacklist: true
+      cheststorage.link.suction.menu.linkcontainer
+      cheststorage.link.suction.menu.upgrade
+      cheststorage.link.suction.menu.whiteblacklist
 ```
 
 ## Admin permissions, is not set default.
   `cheststorage.admin.*`
 * children
 ```
-      cheststorage.forceopen.gui: true
-      cheststorage.open.*: true
-      cheststorage.mainmenu.*: true
-      cheststorage.settingsmenu.*: true
-      cheststorage.link.suction.menu*: true
-      cheststorage.admin.command.reload: true
-      cheststorage.admin.command.give: true
+      cheststorage.forceopen.gui
+      cheststorage.open.*
+      cheststorage.mainmenu.*
+      cheststorage.settingsmenu.*
+      cheststorage.link.suction.menu*
+      cheststorage.admin.command.reload
+      cheststorage.admin.command.give
 ```
