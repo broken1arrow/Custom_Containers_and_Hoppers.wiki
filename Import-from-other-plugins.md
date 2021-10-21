@@ -9,6 +9,7 @@ Is pretty strait forward. Command is /chest import wildchest <type you want to i
 ## Import from Jetshoppers
 
 This is little more complicated. Because you can set up different levels name. You can has set it up like this for example on the image.
+
 ![](https://i.imgur.com/IVdDyUN.png)
 
 
