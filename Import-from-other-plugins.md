@@ -19,4 +19,4 @@ So has set up 3 different ways to import data (So you can chose what some fit yo
 
 *  /chest import jetshoppers semi will add all similar levels to one file (will create new file with settings from jetshoppers and rest will have defult settings) (if it can not match two similar levels you can force two levels to one file). You type same file name a second time or some many times you needed.
  
-* /chest import jetshoppers <filename is optional> manual you will have more control witch file and level some shall match. So you can rename the levels or keep from jetshopers (but need type the level name even if you want keep the old one). If you want a level to new file type new and you get new prompt some suggest a file you has in Chests_and_HoppersSettings folder.
+* /chest import jetshoppers <filename is optional> manual you will have more control witch file and level some shall match. So you can rename the levels or keep from jetshopers (but need type the level name even if you want keep the old one). If you want a level to new file type new and you get new prompt some suggest in chat all files you has in Chests_and_HoppersSettings folder.
