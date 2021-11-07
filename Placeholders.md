@@ -1,7 +1,7 @@
 ## placeholders 
 You can use anywhere. 
 
-*This placeholders will display true or false.
+This placeholders will display true or false.
 ```
 %cch_soundeffects_whenplace% - Effect when place container.
 
