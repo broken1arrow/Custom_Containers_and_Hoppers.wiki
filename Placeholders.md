@@ -25,8 +25,8 @@ This placeholders will display true or false.
 	
 %cch_show_holograms_on_placed_container% - show hologram on containere.
 
-%time_set_in_linkmode% - if it shall automatic turn of link mode.
+%cch_time_set_in_linkmode% - if it shall automatic turn of link mode.
 
-%show_suction_border_place_container% - If true, will show max range for suction. 
+%cch_show_suction_border_place_container% - If true, will show max range for suction. 
 
 ``` 
