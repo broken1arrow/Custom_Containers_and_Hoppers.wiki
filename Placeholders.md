@@ -2,26 +2,26 @@
 You can use anywhere. 
 
 ```
-		soundeffects_whenplace 
+		%cch_soundeffects_whenplace% 
 
-		soundeffects_whenopenclose
+		%cch_soundeffects_whenopenclose%
 
-		displayplayername_onholo
+		%cch_displayplayername_onholo%
 
-		efffects_on_container
+		%cch_efffects_on_container%
 
-		sound_efffects_crafitems
+		%cch_sound_efffects_crafitems%
 
-		identifier.equals("sound_efffects_pickupitems
+		%cch_sound_efffects_pickupitems%
 
-		sound_efffects_sellitems
+		%cch_sound_efffects_sellitems%
 
-		sound_efffects_openclose_container
+		%cch_sound_efffects_openclose_container%
 
-		sound_efffects_place_container
+		%cch_sound_efffects_place_container%
 
-		efffects_on_container_when_place
+		%cch_efffects_on_container_when_place%
 	
-		show_holograms_on_placed_container
+		%cch_show_holograms_on_placed_container%
 
 ``` 
