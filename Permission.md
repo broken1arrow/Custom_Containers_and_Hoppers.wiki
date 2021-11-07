@@ -22,7 +22,7 @@ You has to set it to false in your permission plugin to deny one or several perm
 ```
   
 ### Settings player can change.
-  `cheststorage.settingsmenu.*`
+  `cch.settingsmenu.*`
 *  children
 ```
       cch.settings.suction_border
@@ -41,7 +41,7 @@ You has to set it to false in your permission plugin to deny one or several perm
   
 ```
 ### When right click on link and suction container, open link/suction menu.
-  `cheststorage.link.suction.menu.*`
+  `cch.link.suction.menu.*`
 * children
 ```
       cch.link.suction.menu.linkcontainer
