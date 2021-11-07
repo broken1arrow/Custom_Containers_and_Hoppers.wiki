@@ -4,60 +4,60 @@ All permissions inside the plugin. Give cheststorage.open.* permission will give
 You has to set it to false in your permission plugin to deny one or several perms in the list. 
 
 ### Open recipe menu and filter menu.
-  `cheststorage.open.* `
+  `cch.open.* `
 * children
 ```  
-         cheststorage.open.linkcontainer
-         cheststorage.open.craftingcontainer 
+         cch.open.linkcontainer
+         cch.open.craftingcontainer 
 ```
 ### Open main menu.
-  `cheststorage.mainmenu.* `
+  `cch.mainmenu.* `
 * children
 ```
-      cheststorage.command.menu
-      cheststorage.command.ch.menu
-      cheststorage.mainmenu.openpartylist
-      cheststorage.mainmenu.opensettings
-      cheststorage.mainmenu.opencontainerdata 
+      cch.command.menu
+      cch.command.ch.menu
+      cch.mainmenu.openpartylist
+      cch.mainmenu.opensettings
+      cch.mainmenu.opencontainerdata 
 ```
   
 ### Settings player can change.
   `cheststorage.settingsmenu.*`
 *  children
 ```
-      cheststorage.settings.suction_border
-      cheststorage.settings.hologram
-      cheststorage.settings.effects_container
-      cheststorage.settings.timer_setting
-      cheststorage.settings.effects_container_place
-      cheststorage.settings.show_effects_crafitems
-      cheststorage.settings.show_effects_selltems
-      cheststorage.settings.sound_effects_craftems
-      cheststorage.settings.sound_effects_selltems
-      cheststorage.settings.sound_effects_container_pickupitems
-      cheststorage.settings.sound_effects_openclose
-      cheststorage.settings.display_player_nameonholo
-      cheststorage.settings.sound.effects_container_place
+      cch.settings.suction_border
+      cch.settings.hologram
+      cch.settings.effects_container
+      cch.settings.timer_setting
+      cch.settings.effects_container_place
+      cch.settings.show_effects_crafitems
+      cch.settings.show_effects_selltems
+      cch.settings.sound_effects_craftems
+      cch.settings.sound_effects_selltems
+      cch.settings.sound_effects_container_pickupitems
+      cch.settings.sound_effects_openclose
+      cch.settings.display_player_nameonholo
+      cch.settings.sound.effects_container_place
   
 ```
 ### When right click on link and suction container, open link/suction menu.
   `cheststorage.link.suction.menu.*`
 * children
 ```
-      cheststorage.link.suction.menu.linkcontainer
-      cheststorage.link.suction.menu.upgrade
-      cheststorage.link.suction.menu.whiteblacklist
+      cch.link.suction.menu.linkcontainer
+      cch.link.suction.menu.upgrade
+      cch.link.suction.menu.whiteblacklist
 ```
 
 ## Admin permissions, is not set default.
-  `cheststorage.admin.*`
+  `cch.admin.*`
 * children
 ```
-      cheststorage.forceopen.gui
-      cheststorage.open.*
-      cheststorage.mainmenu.*
-      cheststorage.settingsmenu.*
-      cheststorage.link.suction.menu*
-      cheststorage.admin.command.reload
-      cheststorage.admin.command.give
+      cch.forceopen.gui
+      cch.open.*
+      cch.mainmenu.*
+      cch.settingsmenu.*
+      cch.link.suction.menu*
+      cch.admin.command.reload
+      cch.admin.command.give
 ```
