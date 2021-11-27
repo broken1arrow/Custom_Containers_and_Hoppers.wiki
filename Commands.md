@@ -4,8 +4,8 @@ Command Name | Permission | Explanation
 /cch import `<pluginName> <container type you want to import> <filename> <upgradename>` | cheststorage.admin.command.import | Import data from other plugin.
 /cch import save <yes,no> | cheststorage.admin.command.import | after import save it to database and/or to cache too.
 /cch reload | cheststorage.admin.command.reload | reload the yaml settings.
-/cch give `<filename> <upgradename>` | cheststorage.admin.command.transfer | transfer data to or from SQLite to MySql or opposite.
-/cch transfer `<SQlittle,MySql>`| cheststorage.admin.command.import | Import data from other plugin.
+/cch give `<playername> <type of container> <filename> <upgradename> <amount> ` | cheststorage.admin.command.give | give a container to a player or use it in console. 
+/cch transfer `<SQlittle,MySql>`| cheststorage.admin.command.transfer | transfer data to or from SQLite to MySql or opposite.
 /cch menu | cheststorage.command.menu | open the main menu used for players.
 
 
