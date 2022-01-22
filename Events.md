@@ -1,9 +1,9 @@
 # Custom events you can use.
 
 This plugin has several custom events, for your convenience. If you want to stop or change items (even move them to a different inventory).
+See https://github.com/broken1arrow/CustomContainersAndHoppersAPI for more info.
 
-
-## This event gets triggered before the item gets teleported to inventory.
+## This event gets triggered before the item gets teleported to inventory. 
 
 
 ```
@@ -42,3 +42,15 @@ This plugin has several custom events, for your convenience. If you want to stop
 ```
 
 
+## This event gets triggered before the item gets picked up.
+
+
+```
+	@EventHandler
+	public void hoperMoveItem(final PreSuctionEvent event) {
+		//add your code here, you have acres to isCancelled() and setCancelled() and
+		//locations from the item location and to container (this event get trigged when hopper try pick up 
+		//items).
+	}
+
+```
